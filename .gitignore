@@ -1,0 +1,24 @@
+# dependências
+node_modules/
+
+# builds
+dist/
+build/
+
+# variáveis de ambiente (senhas!)
+.env
+.env.*
+!.env.example
+
+# Netlify
+.netlify/
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# logs
+*.log
+npm-debug.log*
